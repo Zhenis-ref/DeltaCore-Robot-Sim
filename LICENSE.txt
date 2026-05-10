@@ -1,0 +1,29 @@
+DeltaCore Robotics Non-Commercial Research License
+Copyright (c) Zhengis Tileubay
+
+Permission is hereby granted to any person obtaining a copy of this repository and associated documentation files (the "Materials") to use, read, copy, modify, and share the Materials solely for the following purposes:
+
+1. Personal study;
+2. Academic discussion;
+3. Scientific review;
+4. Non-commercial research;
+5. Non-commercial reproducibility and benchmarking.
+
+The following activities are strictly prohibited without prior written permission from the author:
+
+1. Commercial use of the source code, algorithms, models, or derived methods;
+2. Integration into commercial software, products, services, or industrial systems;
+3. Deployment in commercial robotics, autonomous systems, artificial intelligence, control, optimization, or related applications;
+4. Sublicensing, resale, or closed-source commercialization of any part of this repository;
+5. Filing derivative patent claims based substantially on the methods, algorithms, or principles disclosed in this repository.
+
+This repository is provided "as is", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and noninfringement.
+
+In no event shall the author be liable for any claim, damages, or other liability arising from, out of, or in connection with the use of the repository or the Materials.
+
+For commercial licensing, industrial collaboration, technology transfer, or integration into commercial products, prior written permission from the author is required.
+
+Author:
+Zhengis Tileubay
+Founder, DeltaCore Robotics
+Kazakhstan

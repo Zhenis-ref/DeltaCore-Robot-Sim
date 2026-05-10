@@ -1,0 +1,32 @@
+PATENT NOTICE
+
+This repository contains research and demonstration materials related to behavioral stabilization, decision-making, and supervisory control of autonomous robots based on the ΔN–ΔD model.
+
+The underlying methods, algorithms, and control principles are associated with patent-protected subject matter developed by the author.
+
+Relevant priority and patent context include:
+
+Kazakhstan filing priority: 09 July 2025
+PCT filing date: 05 January 2026
+Title: "Method for Controlling the Dynamics of a Complex System"
+
+This repository is published exclusively for:
+
+- scientific research;
+- academic review;
+- non-commercial evaluation;
+- reproducibility and benchmarking.
+
+No license is granted under this repository for:
+
+- commercial implementation;
+- industrial deployment;
+- integration into proprietary control systems;
+- incorporation into commercial robotics, AI, autonomous systems, or software products;
+- technology transfer or sublicensing.
+
+Commercial use, industrial adaptation, licensing, and technology transfer require prior written permission from the author.
+
+Author: Zhengis Tileubay
+Founder, DeltaCore Robotics
+Contact: contact@deltacore-robotics.com
